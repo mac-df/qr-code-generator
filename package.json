@@ -1,7 +1,8 @@
 {
-  "name": "my-v0-project",
+  "name": "qr-code-generator",
   "version": "0.1.0",
-  "private": true,
+  "private": false,
+  "homepage": "./",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
